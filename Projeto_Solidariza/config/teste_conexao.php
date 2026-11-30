@@ -12,6 +12,6 @@ require_once 'conexao.php';
 $smtp = $pdo->query('SELECT count(*) as total from campanhas');
 $resultado = $smtp->fetch();
 
-echo '<h2>Total de campanhas:<strong>' . $resultado['total'] . '</strong></h2>';
+echo '<h2>Total de campanhas: <strong>' . $resultado['total'] . '</strong></h2>';
 
 ?>
