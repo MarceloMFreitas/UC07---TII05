@@ -1,6 +1,7 @@
 # Ignorar arquivos de configuração do Banco de Dados e do sistema
 
 config/conexao.php
+config/conexao_exemplo.php
 
 .DS_Store
 Thumbs.db
