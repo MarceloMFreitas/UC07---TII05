@@ -35,7 +35,7 @@ usuario_id int not null,
 campanha_id int not null,
 item_descricao varchar(255) not null,
 quantidade int not null,
-status_logistica ENUM('pendente', 'em_transito', 'entregue') not null default 'pendente',
+status_logistica ENUM('pendente', 'aprovado', 'coletado') not null default 'pendente',
 data_registro datetime not null default current_timestamp,
 foreign key (usuario_id) references usuarios(id),
 foreign key (campanha_id) references campanhas(id)
