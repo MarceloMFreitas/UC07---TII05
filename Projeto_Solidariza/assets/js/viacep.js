@@ -24,7 +24,7 @@ async function buscarCep(cep) {
             cep: dados.cep,
             logradouro: dados.logradouro,
             bairro: dados.bairro,
-            localidade: dados.localidade,
+            cidade: dados.localidade,
             uf: dados.uf
         }
 
@@ -43,7 +43,7 @@ if (campoCep) {
 
     const campoLogradouro = document.getElementById('logradouro');
     const campoBairro = document.getElementById('bairro');
-    const campoLocalidade = document.getElementById('localidade');
+    const campoLocalidade = document.getElementById('cidade');
     const campoUf = document.getElementById('uf');
     const cepStatus = document.getElementById('cep-status');
     const btnEnviar = document.querySelector('#form-cadastro button[type="submit"]');
@@ -53,6 +53,7 @@ if (campoCep) {
         campoBairro.value = '';
         campoLocalidade.value = '';
         campoUf.value = '';
+        localidade
     }*/
 
     const camposEndereco = [campoLogradouro, campoBairro, campoLocalidade, campoUf];
@@ -98,7 +99,7 @@ if (campoCep) {
         cepStatus.textContent = '';
         campoLogradouro.value = endereco.logradouro;
         campoBairro.value = endereco.bairro;
-        campoLocalidade.value = endereco.localidade;
+        campoLocalidade.value = endereco.cidade;
         campoUf.value = endereco.uf;
 
         cepStatus.textContent = 'Endereço preenchido automaticamente';
