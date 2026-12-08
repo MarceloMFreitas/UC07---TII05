@@ -10,7 +10,7 @@
     $senha = $_POST['senha'] ?? '';
 
     if (empty($email) || empty($senha)) {
-        header('location: ../login.php?error=campos_vazios');
+        header('location: ../login.php?erro=campos_vazios');
         exit;
     }
 
@@ -25,7 +25,7 @@
         $usuario = $stmt->fetch(PDO::FETCH_ASSOC);
 
         if (!$usuario || !password_verify($senha, $usuario['senha'])) {
-            header('location: ../login.php?error=credenciais');
+            header('location: ../login.php?erro=credenciais');
             exit;
         }
 
@@ -42,7 +42,7 @@
 
     }catch(PDOException $erro){
         error_log('Erro no login:'.$erro->getMessage());
-        header('location: ../login.php?error=sistema');
+        header('location: ../login.php?erro=sistema');
         exit;
     }
 
