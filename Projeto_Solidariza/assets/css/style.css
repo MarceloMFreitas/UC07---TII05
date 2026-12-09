@@ -673,3 +673,18 @@ button:disabled {
     color: var(--cor-primaria);              /* Verde Folha */
     border: 1px solid #A5D6A7;
 }
+
+/* ==========================================================================
+   15. ESTADO VAZIO / EMPTY STATE
+   ========================================================================== */
+.estado-vazio {
+    background-color: var(--cor-branco);
+    border: 2px dashed #C8E6C9;
+    border-radius: 12px;
+    padding: 40px 20px;
+    text-align: right;
+    color: var(--cor-texto-claro);
+    font-size: 1.05rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
